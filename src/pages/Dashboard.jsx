@@ -61,7 +61,7 @@ export default function Dashboard() {
         marginBottom:"30px"
       }}>
 
-        <h1 style={{fontSize:"32px",fontWeight:"bold"}}>
+        <h1 style={{ fontSize: "32px", fontWeight: "bold" }}>
           🌾 Smart Agriculture Dashboard
         </h1>
 
